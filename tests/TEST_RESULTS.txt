@@ -1,0 +1,61 @@
+===== TIC TAC TOE TEST SUITE =====
+
+--- Board ---
+[PASS] empty board has no winner
+[PASS] empty board is not a draw
+[PASS] empty board has 9 available moves
+[PASS] position 0 is invalid
+[PASS] position 10 is invalid
+[PASS] position 1 is valid on empty board
+[PASS] valid move accepted
+[PASS] occupied cell rejected
+[PASS] invalid symbol rejected
+[PASS] getCell returns the placed symbol
+[PASS] getCell out of range returns null char
+[PASS] 8 available moves after one move
+[PASS] reset clears the board
+[PASS] row 1 win detected
+[PASS] row 2 win detected
+[PASS] row 3 win detected
+[PASS] column 1 win detected
+[PASS] column 2 win detected
+[PASS] column 3 win detected
+[PASS] main diagonal win detected
+[PASS] anti diagonal win detected
+[PASS] full board with no line has no winner
+[PASS] full board with no line is a draw
+[PASS] no available moves on a full board
+[PASS] board with an empty cell is not a draw
+
+--- Scoreboard ---
+[PASS] new scoreboard starts at zero
+[PASS] player 1 win counted
+[PASS] player 2 win counted
+[PASS] draw counted
+[PASS] reset clears the scores
+
+--- Strategies ---
+[PASS] random strategy returns a position in range
+[PASS] random strategy returns an empty cell
+[PASS] random strategy returns -1 on a full board
+[PASS] medium strategy completes its own line
+[PASS] medium strategy blocks the opponent
+[PASS] medium strategy takes the centre when free
+[PASS] medium strategy returns -1 on a full board
+[PASS] minimax completes its own line
+[PASS] minimax blocks the opponent
+[PASS] minimax returns -1 on a full board
+[PASS] minimax never loses in 100 games against random play
+
+--- Player hierarchy ---
+[PASS] human player keeps its name
+[PASS] human player keeps its symbol
+[PASS] computer player name through the base class
+[PASS] computer player symbol through the base class
+[PASS] base-class pointer asks the computer for a move
+[PASS] strategy can be swapped at runtime
+
+===== RESULT =====
+Passed: 47
+Failed: 0
+ALL TESTS PASSED
