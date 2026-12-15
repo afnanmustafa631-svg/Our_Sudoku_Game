@@ -1,0 +1,5 @@
+C:/AI 2/term 1/object oriented programming/Tic_Tac_Toe_Game_Final2/Tic_Tac_Toe_Game/gui/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug/CMakeFiles/TicTacToeGUI.dir
+C:/AI 2/term 1/object oriented programming/Tic_Tac_Toe_Game_Final2/Tic_Tac_Toe_Game/gui/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug/CMakeFiles/edit_cache.dir
+C:/AI 2/term 1/object oriented programming/Tic_Tac_Toe_Game_Final2/Tic_Tac_Toe_Game/gui/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug/CMakeFiles/rebuild_cache.dir
+C:/AI 2/term 1/object oriented programming/Tic_Tac_Toe_Game_Final2/Tic_Tac_Toe_Game/gui/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug/CMakeFiles/TicTacToeGUI_autogen_timestamp_deps.dir
+C:/AI 2/term 1/object oriented programming/Tic_Tac_Toe_Game_Final2/Tic_Tac_Toe_Game/gui/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug/CMakeFiles/TicTacToeGUI_autogen.dir

@@ -55,7 +55,7 @@ Tic_Tac_Toe_Game/
 │   ├── Test_Cases.md          test cases and their recorded results
 │   └── OOP_Design.md          where each OOP concept lives in the code
 ├── README.ar.md          النسخة العربية من هذا الملف
-└── gui/                  optional Qt GUI, not implemented (console version was submitted)
+└── gui/                  Qt Widgets GUI (mainwindow.h/.cpp, main.cpp, CMakeLists.txt)
 ```
 
 ## Build and run
@@ -91,6 +91,6 @@ Last recorded run: **47 passed, 0 failed** (see `tests/TEST_RESULTS.txt`).
 ## Notes
 
 - The project targets C++17 and uses only the standard library.
-- The Qt GUI was started but not finished, so the submitted version is the console version, which the
-  assignment allows. The placeholder GUI files are kept in `gui/` for reference.
+- Two interfaces are included: the console application in `src/`, and a Qt Widgets GUI in `gui/` that
+  reuses the same classes. See `gui/NOTE.md` for how to build it.
 - Known limitations are listed at the end of `docs/Test_Cases.md`.
